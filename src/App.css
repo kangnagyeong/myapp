@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -35,4 +35,103 @@
   to {
     transform: rotate(360deg);
   }
+} */
+
+/* 계산기 컨테이너 스타일 */
+.calculator {
+  width: 320px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 25px;
+  background: #1c1c1c;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.4);
+  color: white;
+  font-family: sans-serif;
+}
+
+/* 표시창 */
+.display {
+  width: 100%;
+  height: 80px;
+  background: #000;
+  color: #0f0;
+  font-size: 32px;
+  text-align: right;
+  padding: 15px;
+  border-radius: 15px;
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+/* 버튼 그리드 */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* 버튼 기본 */
+button {
+  height: 65px;
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  border-radius: 50%;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #444;
+}
+
+/* 연산자 버튼 (오른쪽 열 + 마지막 "=") */
+button:nth-child(4n),
+button:last-child {
+  background: #f79a0e;
+}
+
+button:nth-child(4n):hover,
+button:last-child:hover {
+  background: #ffb347;
+}
+
+/* C 버튼 */
+button:nth-child(14) {
+  background: #d9534f;
+}
+
+button:nth-child(14):hover {
+  background: #ff6663;
+}
+
+/* 기록 영역 */
+.history {
+  margin-top: 20px;
+  background: #2c2c2c;
+  padding: 10px;
+  border-radius: 10px;
+  color: #ddd;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.history h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  color: #f79a0e;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history li {
+  margin-bottom: 5px;
+  font-size: 14px;
 }
